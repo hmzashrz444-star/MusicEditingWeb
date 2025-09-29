@@ -1,0 +1,22 @@
+<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_250_27764)">
+<rect x="0.5" width="24" height="24" rx="12" fill="white"/>
+<mask id="mask0_250_27764" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="25" height="24">
+<path d="M12.5 22C18.023 22 22.5 17.523 22.5 12C22.5 6.477 18.023 2 12.5 2C6.977 2 2.5 6.477 2.5 12C2.5 17.523 6.977 22 12.5 22Z" fill="white" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+<path d="M10.5 12V8.53601L13.5 10.268L16.5 12L13.5 13.732L10.5 15.464V12Z" fill="black" stroke="black" stroke-width="4" stroke-linejoin="round"/>
+</mask>
+<g mask="url(#mask0_250_27764)">
+<path d="M0.5 0H24.5V24H0.5V0Z" fill="url(#paint0_linear_250_27764)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_250_27764" x1="-0.999999" y1="-5.5" x2="25" y2="30" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3220E5"/>
+<stop offset="0.531896" stop-color="#7634CC"/>
+<stop offset="1" stop-color="#80009C"/>
+</linearGradient>
+<clipPath id="clip0_250_27764">
+<rect x="0.5" width="24" height="24" rx="12" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: #fff;
+  background: #000;
+  -ms-overflow-style: none;
+  /* Internet Explorer and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+body::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari, Opera */
+}
+
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animation-delay-200 {
+    animation-delay: 0.2s;
+  }
+
+  .animation-delay-400 {
+    animation-delay: 0.4s;
+  }
+
+  .wave-bar {
+    border-radius: 0 0 4px 4px;
+  }
+
+  .animate-wave {
+    animation: wave 1.5s infinite ease-in-out;
+  }
+
+  .animation-delay-200 {
+    animation-delay: 0.2s;
+  }
+
+  .animation-delay-400 {
+    animation-delay: 0.4s;
+  }
+
+  .animation-delay-600 {
+    animation-delay: 0.6s;
+  }
+
+  @keyframes wave {
+    0% {
+      transform: scaleY(1);
+    }
+    50% {
+      transform: scaleY(1.5);
+    }
+    100% {
+      transform: scaleY(1);
+    }
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes zoomOut {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(0);
+  }
+}
+
+.zoom-in {
+  animation: zoomIn 0.8s forwards;
+}
+
+.zoom-out {
+  animation: zoomOut 0.5s forwards;
+}
+
+.music-listed {
+  transition: transform 0.6s ease-in-out,  0.6s ease-in-out;
+}
+
+.music-listed-hidden {
+  transform: translateY(10px);
+
+  transition: all 0.5s ease-in-out;
+}
+
+.music-listed-visible {
+  transform: translateY(-152.5px);
+
+  transition: all 0.7s ease-in;
+}
+
+
+.border-gradient {
+  border-image: linear-gradient(90deg, #3220E5 0%, #7659E0 20%, #8454DA 40%, #9246CD 60%, #9E3EC6 80%, #80009C 100%);
+  border-image-slice: 1;
+}
+
+.border-gradient-row {
+  border-image: linear-gradient(90deg, #3220E5 0%, #7659E0 20%, #8454DA 40%, #9246CD 60%, #9E3EC6 80%, #80009C 100%);
+  border-image-slice: 1;
+  border-bottom-width: 1px;
+}
+
+.border-gradient-cell {
+  border-image: linear-gradient(90deg, #3220E5 0%, #7659E0 20%, #8454DA 40%, #9246CD 60%, #9E3EC6 80%, #80009C 100%);
+  border-image-slice: 1;
+  border-left-width: 0.5px;
+  border-right-width: 0.5px;
+}
